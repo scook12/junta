@@ -1,0 +1,14 @@
+# Start the app with --config config/settings.toml to use this example.
+# "system" follows changes to the operating system. Use "light" or "dark" to pin it.
+appearance = "system"
+
+# These font families override the theme's families. Use an exact installed or bundled name.
+# "system" selects the native UI or monospace family for that role.
+# Other bundled choices are "Atkinson Hyperlegible" and "Fira Code".
+ui_font = "Inter"
+mono_font = "Hack"
+user_on_right = true
+
+# Relative to this settings file. Omit the key or use "" for Kit's built-in palettes.
+# The first light and first dark variant apply. A missing variant uses Kit's default.
+theme_path = "harbor.json"

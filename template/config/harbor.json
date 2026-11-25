@@ -1,0 +1,29 @@
+{
+  "name": "Harbor",
+  "themes": [
+    {
+      "name": "Harbor Light",
+      "mode": "light",
+      "colors": {
+        "background": "#f5faf9",
+        "foreground": "#172e30",
+        "sidebar.background": "#e8f3f1",
+        "primary.background": "#186862",
+        "primary.foreground": "#ffffff",
+        "ring": "#187e75"
+      }
+    },
+    {
+      "name": "Harbor Dark",
+      "mode": "dark",
+      "colors": {
+        "background": "#142425",
+        "foreground": "#e4f3ef",
+        "sidebar.background": "#192e30",
+        "primary.background": "#86d5c8",
+        "primary.foreground": "#103431",
+        "ring": "#78cdbf"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Keep upstream files byte-identical to SHA256SUMS across Git checkouts.
+*.ttf binary
+*-OFL.txt -text -whitespace
+*-LICENSE.* -text -whitespace

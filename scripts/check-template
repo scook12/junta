@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+
+root=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
+tmp=$(mktemp -d)
+app="$tmp/smoke-desk"
+trap 'rm -rf -- "$app"; rmdir -- "$tmp"' EXIT
+export CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$root/target}"
+
+cargo generate --silent --path "$root/template" --name smoke-desk --destination "$tmp" --vcs none
+cmp "$root/template/.github/workflows/ci.yml" "$app/.github/workflows/ci.yml"
+cd "$app"
+(cd assets/fonts && shasum -a 256 -c SHA256SUMS)
+cargo fmt --all -- --check
+cargo clippy --locked --all-targets -- -D warnings
+cargo test --locked --all-targets
+cargo build --locked
+cargo run --quiet --locked -- --help
