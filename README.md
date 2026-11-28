@@ -13,12 +13,12 @@ cargo install cargo-generate --version 0.23.5 --locked
 From this checkout:
 
 ```sh
-cargo generate --path ./template --name field-notes --destination ..
-cd ../field-notes
+cargo generate --path ./template --name my-app --destination ..
+cd ../my-app
 cargo run --locked
 ```
 
-From the published repository, use `cargo generate --git https://github.com/scook12/junta.git template --name field-notes`. Add `--revision <commit>` to use a particular version. The first build needs internet access for Rust and Cargo packages. The running example needs neither network access nor credentials.
+From the published repository, use `cargo generate --git https://github.com/scook12/junta.git template --name my-app`. Add `--revision <commit>` to use a particular version.
 
 Press **Cmd+K** and choose **New record**. Use **Cmd+2** to focus chat and send a message to the offline demo. Both side panels resize by dragging and can be hidden independently. Records, their selection, panel layout, and the conversation are local to this generated app.
 
