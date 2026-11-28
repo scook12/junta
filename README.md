@@ -1,4 +1,4 @@
-# Junta desktop starter
+# GPUI Kit Desktop Starter
 
 Generate a standalone, keyboard-first Rust desktop app built on [GPUI Kit](https://github.com/longbridge/gpui-kit). The example pairs an editable collection with an offline agent conversation. Replace either without rebuilding the shell. Generated apps do not depend on this repository.
 
@@ -18,7 +18,7 @@ cd ../my-app
 cargo run --locked
 ```
 
-From the published repository, use `cargo generate --git https://github.com/scook12/junta.git template --name my-app`. Add `--revision <commit>` to use a particular version.
+From the published repository, use `cargo generate scook12/junta-gpui-kit-starter template --name my-app`. Add `--revision <commit>` to use a particular version.
 
 Press **Cmd+K** and choose **New record**. Use **Cmd+2** to focus chat and send a message to the offline demo. Both side panels resize by dragging and can be hidden independently. Records, their selection, panel layout, and the conversation are local to this generated app.
 
@@ -34,4 +34,4 @@ The script creates a clean, named app outside the checkout. It verifies the bund
 
 ## License
 
-Junta is licensed under the [MIT License](LICENSE). Generated apps include the starter code's notice in `LICENSE-Junta`. The bundled fonts retain their [upstream licenses](template/assets/fonts/README.md).
+Licensed under the [MIT License](LICENSE). Generated apps include the starter code's notice in `LICENSE-Junta`. The bundled fonts retain their [upstream licenses](template/assets/fonts/README.md).
