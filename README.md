@@ -31,3 +31,7 @@ The generated [README](template/README.md) covers settings, themes, fonts, keybo
 ```
 
 The script creates a clean, named app outside the checkout. It verifies the bundled fonts and notices, checks formatting, runs Clippy with warnings denied, exercises Rust and GPUI interaction tests, and builds the binary using the generated lockfile. The root CI runs this same command. The CI copied into a new app runs Cargo directly. Do not run Cargo inside `template/`; its manifest and lockfile contain generator variables.
+
+## License
+
+Junta is licensed under the [MIT License](LICENSE). Generated apps include the starter code's notice in `LICENSE-Junta`. The bundled fonts retain their [upstream licenses](template/assets/fonts/README.md).
